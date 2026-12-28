@@ -1,0 +1,127 @@
+
+
+<!DOCTYPE html>
+
+<html lang="en">
+
+<head>
+
+<meta charset="UTF-8">
+
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>StarPay</title>
+
+<style>
+
+*{box-sizing:border-box}
+
+body{
+
+ margin:0;
+
+ font-family:Arial,sans-serif;
+
+ background:#f2f7f3;
+
+ color:#183c2b;
+
+}
+
+header{
+
+ background:#087b45;
+
+ color:white;
+
+ padding:22px;
+
+ text-align:center;
+
+ font-size:25px;
+
+ font-weight:bold;
+
+}
+
+.container{padding:18px;max-width:500px;margin:auto}
+
+.balance{
+
+ background:linear-gradient(135deg,#087b45,#20ae70);
+
+ color:white;padding:25px;border-radius:18px;
+
+}
+
+.balance h1{font-size:32px;margin:12px 0}
+
+.grid{display:grid;grid-template-columns:1fr 1fr;gap:14px;margin-top:20px}
+
+.card{
+
+ background:white;padding:22px 10px;border-radius:14px;
+
+ text-align:center;box-shadow:0 2px 10px #0000000d;
+
+}
+
+.card b{display:block;margin-top:10px}
+
+h3{margin-top:25px}
+
+.note{background:#fff;padding:15px;border-radius:12px;color:#555}
+
+footer{text-align:center;padding:25px;color:#777}
+
+</style>
+
+</head>
+
+<body>
+
+<header>⭐ StarPay</header>
+
+<div class="container">
+
+ <div class="balance">
+
+  <div>Available Balance</div>
+
+  <h1>₹ 0.00</h1>
+
+  <small>Demo Account</small>
+
+ </div>
+
+ <div class="grid">
+
+  <div class="card">💰<b>Deposit</b></div>
+
+  <div class="card">🏦<b>Withdraw</b></div>
+
+  <div class="card">📊<b>History</b></div>
+
+  <div class="card">👥<b>My Team</b></div>
+
+  <div class="card">🎮<b>Games</b></div>
+
+  <div class="card">👤<b>Profile</b></div>
+
+ </div>
+
+ <h3>Welcome to StarPay!</h3>
+
+ <div class="note">
+
+  This is a demo website. No real money transactions are enabled.
+
+ </div>
+
+</div>
+
+<footer>© 2026 StarPay</footer>
+
+</body>
+
+</html>
